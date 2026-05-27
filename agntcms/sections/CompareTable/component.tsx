@@ -36,7 +36,6 @@ function ValueCell({ value, spotlight }: { value: string; spotlight: boolean }) 
 export function CompareTableComponent({ eyebrow, headline, columns, groups }: Props) {
   const cols = read(columns)
   const spotlights = cols.map((c) => Boolean(read(c.spotlight)))
-  const groupList = read(groups)
 
   return (
     <section className="px-8 pt-8 pb-20">
@@ -72,21 +71,33 @@ export function CompareTableComponent({ eyebrow, headline, columns, groups }: Pr
             ))}
 
             {/* Groups */}
-            {groupList.map((g, gi) => (
-              <div key={gi} className="contents">
-                <div className="col-span-4 border-t border-ink-100 bg-paper-100 px-6 pb-2 pt-6 font-mono text-[10px] uppercase tracking-[0.1em] text-ink-500">
-                  {read(g.name)}
-                </div>
-                {read(g.rows).map((r, ri) => (
-                  <div key={ri} className="contents">
-                    <div className="border-t border-ink-100 px-6 py-3.5 text-sm text-ink">{read(r.feature)}</div>
-                    <ValueCell value={read(r.c1)} spotlight={spotlights[0] ?? false} />
-                    <ValueCell value={read(r.c2)} spotlight={spotlights[1] ?? false} />
-                    <ValueCell value={read(r.c3)} spotlight={spotlights[2] ?? false} />
+            <EditableList
+              field={groups}
+              itemSchema={schema.groups.itemSchema}
+              className="contents"
+              renderItem={(g) => (
+                <div className="contents">
+                  <div className="col-span-4 border-t border-ink-100 bg-paper-100 px-6 pb-2 pt-6 font-mono text-[10px] uppercase tracking-[0.1em] text-ink-500">
+                    <EditableText field={g.name} as="span" />
                   </div>
-                ))}
-              </div>
-            ))}
+                  <EditableList
+                    field={g.rows}
+                    itemSchema={schema.groups.itemSchema.rows.itemSchema}
+                    className="contents"
+                    renderItem={(r) => (
+                      <div className="contents">
+                        <div className="border-t border-ink-100 px-6 py-3.5 text-sm text-ink">
+                          <EditableText field={r.feature} as="span" />
+                        </div>
+                        <ValueCell value={read(r.c1)} spotlight={spotlights[0] ?? false} />
+                        <ValueCell value={read(r.c2)} spotlight={spotlights[1] ?? false} />
+                        <ValueCell value={read(r.c3)} spotlight={spotlights[2] ?? false} />
+                      </div>
+                    )}
+                  />
+                </div>
+              )}
+            />
           </div>
         </div>
       </div>
