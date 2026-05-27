@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Product — Aura Labs</title>
+  <meta name="viewport" content="width=1240">
+  <link rel="icon" href="assets/logo-mark.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- =================== NAV =================== -->
+<nav class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-brand">
+      <svg viewBox="0 0 40 40" width="28" height="28" fill="none">
+        <circle cx="20" cy="20" r="19" stroke="currentColor" stroke-width="1.2"/>
+        <circle cx="20" cy="20" r="13" stroke="currentColor" stroke-width="1.2"/>
+        <circle cx="20" cy="20" r="7"  stroke="currentColor" stroke-width="1.2"/>
+        <circle cx="27" cy="20" r="3"  fill="#D4F25C"/>
+      </svg>
+      <div style="line-height: 1;">
+        <span class="wm-aura">Aura</span><span class="wm-labs">Labs</span>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="product.html" class="is-active">Product</a>
+      <a href="customers.html">Customers</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="#">Changelog</a>
+      <a href="#">Docs</a>
+    </div>
+    <div class="nav-cta">
+      <a href="#">Sign in</a>
+      <a href="#" class="btn btn-primary">Book a walkthrough <span style="font-family: var(--font-mono);">→</span></a>
+    </div>
+  </div>
+</nav>
+
+<!-- =================== SUBHERO =================== -->
+<section class="subhero">
+  <div class="container">
+    <div class="subhero-grid">
+      <div>
+        <span class="eyebrow eyebrow-light">THE PLATFORM · 2026.2</span>
+        <h1 class="display-xl" style="font-size: 84px;">Operations, observed.</h1>
+        <p class="lead">Three modules, one operating picture. Monitor live data, connect what you already run, and publish forecasts back into the same view your team is already watching.</p>
+      </div>
+      <div class="subhero-meta">
+        <div class="row"><span>RELEASE</span><span>2026.2 · 12 May</span></div>
+        <div class="row"><span>UPTIME · TTM</span><span>99.987%</span></div>
+        <div class="row"><span>REGIONS</span><span>EU · UK · US · SG</span></div>
+        <div class="row"><span>COMPLIANCE</span><span>SOC 2 · ISO 27001</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== MONITOR =================== -->
+<section class="container">
+  <div class="module" id="monitor">
+    <div class="module-text">
+      <span class="eyebrow">01 · MONITOR</span>
+      <h2>The control room your team already wanted.</h2>
+      <p>Pulse is a live operating picture for every team that touches money or movement. Streaming KPIs, audit-grade history, anomaly callouts. The page never reloads — values just change.</p>
+      <ul class="module-bullets">
+        <li><span class="label">Freshness</span><span><b>42ms p95</b> across 9 streaming sources. Sub-second on every supported feed.</span></li>
+        <li><span class="label">History</span><span>Audit-grade, append-only event store. Replay any KPI to any minute since onboarding.</span></li>
+        <li><span class="label">Alerting</span><span>Routes to Slack, PagerDuty, Opsgenie, MS Teams, or a webhook. Quiet hours respected per team.</span></li>
+        <li><span class="label">Annotations</span><span>Pin context to any movement — release notes, incidents, weather, fuel prices. The next analyst sees the story.</span></li>
+      </ul>
+      <a href="#" class="btn btn-ghost">Open the Monitor docs <span style="font-family: var(--font-mono);">→</span></a>
+    </div>
+    <div class="module-visual">
+      <div class="mon-grid">
+        <div class="mon-card feature">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; position: relative;">
+            <div>
+              <div class="eyebrow eyebrow-light">ORDERS / MIN · EMEA</div>
+              <div class="num" style="font-size: 56px; font-family: var(--font-sans); font-weight: 500; line-height: 1; letter-spacing: -0.02em; margin-top: 10px; color: var(--paper);">412</div>
+              <div class="delta">▲ 6.2% vs 4-week median</div>
+            </div>
+            <span class="live-dot">LIVE</span>
+          </div>
+          <div class="lbl">Peak today 11:45 BST · trailing 30-day high since 02 May</div>
+          <svg viewBox="0 0 460 50" preserveAspectRatio="none" style="width: 100%; height: 50px; margin-top: 12px; position: relative;">
+            <polyline points="0,40 30,38 60,34 90,30 120,32 150,26 180,20 210,22 240,16 270,12 300,18 330,14 360,8 390,12 420,6 460,4" fill="none" stroke="#D4F25C" stroke-width="1.8"/>
+            <circle cx="460" cy="4" r="5" fill="rgba(212,242,92,0.4)"/>
+            <circle cx="460" cy="4" r="2.5" fill="#D4F25C"/>
+          </svg>
+        </div>
+        <div class="mon-card">
+          <div class="eyebrow">CASH POSITION · GBP</div>
+          <div class="num">£42.8M</div>
+          <div class="delta up">▲ £1.2M overnight</div>
+          <svg class="spark" viewBox="0 0 200 36" preserveAspectRatio="none">
+            <polyline points="0,24 20,22 40,26 60,20 80,18 100,20 120,16 140,18 160,12 180,14 200,8" fill="none" stroke="#0E1014" stroke-width="1.4"/>
+          </svg>
+        </div>
+        <div class="mon-card">
+          <div class="eyebrow">STOCKOUT RISK · DC</div>
+          <div class="num">3 SKUs</div>
+          <div class="delta down">▼ 11 vs yesterday</div>
+          <svg class="spark" viewBox="0 0 200 36" preserveAspectRatio="none">
+            <polyline points="0,8 20,12 40,10 60,16 80,14 100,18 120,22 140,20 160,26 180,28 200,30" fill="none" stroke="#0E1014" stroke-width="1.4"/>
+          </svg>
+        </div>
+        <div class="mon-card">
+          <div class="eyebrow">SETTLEMENT QUEUE</div>
+          <div class="num">128</div>
+          <div class="delta flat">— flat vs Tue 14:00</div>
+          <svg class="spark" viewBox="0 0 200 36" preserveAspectRatio="none">
+            <polyline points="0,16 20,18 40,14 60,18 80,16 100,18 120,16 140,18 160,16 180,18 200,16" fill="none" stroke="#0E1014" stroke-width="1.4"/>
+          </svg>
+        </div>
+        <div class="mon-card">
+          <div class="eyebrow">FX EUR · GBP</div>
+          <div class="num">0.8412</div>
+          <div class="delta up">▲ 0.0008 since open</div>
+          <svg class="spark" viewBox="0 0 200 36" preserveAspectRatio="none">
+            <polyline points="0,20 20,18 40,22 60,20 80,16 100,18 120,14 140,16 160,10 180,12 200,8" fill="none" stroke="#0E1014" stroke-width="1.4"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== CONNECT =================== -->
+<section class="container">
+  <div class="module" id="connect" style="grid-template-columns: 1.15fr 1fr;">
+    <div class="module-visual conn">
+      <div class="conn-grid">
+        <div class="conn-col-h">SOURCES</div>
+        <div class="conn-col-h">AURA</div>
+        <div class="conn-col-h">DESTINATIONS</div>
+
+        <div>
+          <div class="conn-src">SAP S/4HANA <span class="dot"></span></div>
+          <div class="conn-src">Oracle Fusion <span class="dot"></span></div>
+          <div class="conn-src">NetSuite EU <span class="dot"></span></div>
+          <div class="conn-src">Kafka · orders <span class="dot"></span></div>
+          <div class="conn-src">Bloomberg B-Pipe <span class="dot"></span></div>
+          <div class="conn-src">ECB FX feed <span class="dot flag"></span></div>
+        </div>
+
+        <div style="display: flex; align-items: center; justify-content: center;">
+          <div class="conn-hub">
+            <span>aura</span>
+            <small>signals</small>
+          </div>
+        </div>
+
+        <div>
+          <div class="conn-out">Pulse dashboard <span class="meta">live</span></div>
+          <div class="conn-out">Slack #ops-alerts <span class="meta">webhook</span></div>
+          <div class="conn-out">Snowflake · marts <span class="meta">reverse-etl</span></div>
+          <div class="conn-out">Looker · model <span class="meta">push</span></div>
+          <div class="conn-out">PagerDuty <span class="meta">on-call</span></div>
+          <div class="conn-out">CSV · daily 06:00 <span class="meta">sftp</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="module-text">
+      <span class="eyebrow">02 · CONNECT</span>
+      <h2>Plug in to the systems you already run.</h2>
+      <p>82 first-party connectors, with the boring parts handled — schema mapping, drift detection, watermarks, reverse-ETL. Add a source in the morning; see it on the dashboard before lunch.</p>
+      <ul class="module-bullets">
+        <li><span class="label">Latency</span><span><b>Sub-second</b> on Kafka, Kinesis, Postgres CDC, and supported broker feeds.</span></li>
+        <li><span class="label">Drift</span><span>Schema changes flagged, never silently dropped. One-click reconcile, with downstream impact preview.</span></li>
+        <li><span class="label">Residency</span><span>Data stays in EU, UK, US or SG by configuration — single-tenant deploys on request.</span></li>
+        <li><span class="label">SDK</span><span>Custom sources in 30 lines of Python or TypeScript. The connector you write looks like the ones Aura ships.</span></li>
+      </ul>
+      <a href="#" class="btn btn-ghost">Browse all 82 connectors <span style="font-family: var(--font-mono);">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- =================== FORECAST =================== -->
+<section class="container">
+  <div class="module" id="forecast">
+    <div class="module-text">
+      <span class="eyebrow">03 · FORECAST</span>
+      <h2>Models the planning team can build themselves.</h2>
+      <p>A visual model builder for demand, anomaly, ETA and cash-flow forecasting. Drop in features, pick a target, run on managed compute. Publish the output as a live signal back into Pulse.</p>
+      <ul class="module-bullets">
+        <li><span class="label">Accuracy</span><span><b>4.2% median MAPE</b> across 1,400+ production models. Backtest every change before deploy.</span></li>
+        <li><span class="label">Compute</span><span>Managed CPU and GPU pools. A 90-day backtest on 18 months of order history runs in under two minutes.</span></li>
+        <li><span class="label">Versioning</span><span>Every model is git-backed. Diff features, parameters and metrics between runs. Roll back in one click.</span></li>
+        <li><span class="label">Explainability</span><span>SHAP plots, partial-dependence views, and a plain-English summary auto-generated for each forecast.</span></li>
+      </ul>
+      <a href="#" class="btn btn-ghost">Open the Forecast docs <span style="font-family: var(--font-mono);">→</span></a>
+    </div>
+    <div class="module-visual">
+      <div class="fc-toolbar">
+        <span class="tab is-active">Canvas</span>
+        <span class="tab">Backtest</span>
+        <span class="tab">Schedule</span>
+        <span class="tab">Publish</span>
+        <span style="margin-left: auto; font-family: var(--font-mono); font-size: 11px; color: var(--ink-500);">demand_emea_v14 · last run 02:14 BST</span>
+      </div>
+      <div class="fc-canvas">
+        <!-- nodes -->
+        <div class="fc-node" style="left: 8px; top: 24px;">
+          <span class="ttl">Orders · 18mo</span>
+          <span class="sub">source · sap_prod</span>
+        </div>
+        <div class="fc-node" style="left: 8px; top: 112px;">
+          <span class="ttl">Promotions</span>
+          <span class="sub">source · marketing_db</span>
+        </div>
+        <div class="fc-node" style="left: 8px; top: 200px;">
+          <span class="ttl">FX EUR/GBP</span>
+          <span class="sub">source · ecb_fx</span>
+        </div>
+
+        <div class="fc-node" style="left: 156px; top: 64px;">
+          <span class="ttl">Feature join</span>
+          <span class="sub">window 14d · lag 3</span>
+        </div>
+        <div class="fc-node" style="left: 156px; top: 160px;">
+          <span class="ttl">Seasonality</span>
+          <span class="sub">fourier · k=8</span>
+        </div>
+
+        <div class="fc-node" style="left: 304px; top: 112px;">
+          <span class="ttl">Gradient boost</span>
+          <span class="sub">lightgbm · d=6</span>
+        </div>
+
+        <div class="fc-node out" style="left: 432px; top: 112px;">
+          <span class="ttl">demand_emea</span>
+          <span class="sub">signal · live</span>
+        </div>
+
+        <!-- lines -->
+        <svg style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none;" preserveAspectRatio="none" viewBox="0 0 560 280">
+          <path d="M124 44 C 140 44, 144 82, 156 82" stroke="#7C8497" stroke-width="1" fill="none"/>
+          <path d="M124 132 C 140 132, 144 92, 156 92" stroke="#7C8497" stroke-width="1" fill="none"/>
+          <path d="M124 132 C 140 132, 144 178, 156 178" stroke="#7C8497" stroke-width="1" fill="none"/>
+          <path d="M124 220 C 140 220, 144 188, 156 188" stroke="#7C8497" stroke-width="1" fill="none"/>
+          <path d="M272 82 C 290 82, 294 128, 304 128" stroke="#7C8497" stroke-width="1" fill="none"/>
+          <path d="M272 178 C 290 178, 294 138, 304 138" stroke="#7C8497" stroke-width="1" fill="none"/>
+          <path d="M420 132 C 426 132, 428 132, 432 132" stroke="#D4F25C" stroke-width="1.6" fill="none"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== CONNECTOR WALL =================== -->
+<section class="connector-wall">
+  <div class="container">
+    <div class="connector-head">
+      <div>
+        <span class="eyebrow">CONNECTORS</span>
+        <h2 class="display-md" style="margin-top: 12px;">Eighty-two ways in.<br/>Fourteen more this quarter.</h2>
+      </div>
+      <a href="#" class="btn btn-ghost">See the full directory <span style="font-family: var(--font-mono);">→</span></a>
+    </div>
+    <div class="connector-grid">
+      <div class="connector"><span class="glyph">S</span><span class="name">SAP S/4HANA</span><span class="meta">erp · streaming</span></div>
+      <div class="connector"><span class="glyph">O</span><span class="name">Oracle Fusion</span><span class="meta">erp · streaming</span></div>
+      <div class="connector"><span class="glyph">N</span><span class="name">NetSuite</span><span class="meta">erp · polling</span></div>
+      <div class="connector"><span class="glyph mono">SF</span><span class="name">Snowflake</span><span class="meta">warehouse</span></div>
+      <div class="connector"><span class="glyph mono">BQ</span><span class="name">BigQuery</span><span class="meta">warehouse</span></div>
+      <div class="connector"><span class="glyph mono">DB</span><span class="name">Databricks</span><span class="meta">warehouse</span></div>
+      <div class="connector"><span class="glyph">P</span><span class="name">Postgres CDC</span><span class="meta">db · live</span></div>
+      <div class="connector"><span class="glyph mono">MY</span><span class="name">MySQL CDC</span><span class="meta">db · live</span></div>
+      <div class="connector"><span class="glyph">K</span><span class="name">Kafka</span><span class="meta">stream</span></div>
+      <div class="connector"><span class="glyph mono">KN</span><span class="name">Kinesis</span><span class="meta">stream</span></div>
+      <div class="connector"><span class="glyph">B</span><span class="name">Bloomberg B-Pipe</span><span class="meta">market data</span></div>
+      <div class="connector"><span class="glyph">R</span><span class="name">Refinitiv Elektron</span><span class="meta">market data</span></div>
+      <div class="connector"><span class="glyph">E</span><span class="name">ECB FX</span><span class="meta">reference</span></div>
+      <div class="connector"><span class="glyph">S</span><span class="name">Stripe</span><span class="meta">payments</span></div>
+      <div class="connector"><span class="glyph">A</span><span class="name">Adyen</span><span class="meta">payments</span></div>
+      <div class="connector"><span class="glyph">S</span><span class="name">Salesforce</span><span class="meta">crm</span></div>
+      <div class="connector"><span class="glyph">H</span><span class="name">HubSpot</span><span class="meta">crm</span></div>
+      <div class="connector"><span class="glyph">Z</span><span class="name">Zendesk</span><span class="meta">support</span></div>
+      <div class="connector"><span class="glyph">M</span><span class="name">Manhattan WMS</span><span class="meta">warehouse</span></div>
+      <div class="connector"><span class="glyph">B</span><span class="name">Blue Yonder</span><span class="meta">planning</span></div>
+      <div class="connector"><span class="glyph">C</span><span class="name">Coupa</span><span class="meta">procurement</span></div>
+      <div class="connector"><span class="glyph">W</span><span class="name">Workday</span><span class="meta">hr · finance</span></div>
+      <div class="connector"><span class="glyph mono">+59</span><span class="name">Browse all</span><span class="meta">directory</span></div>
+      <div class="connector"><span class="glyph">·</span><span class="name">Custom SDK</span><span class="meta">python · ts</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== SPECS =================== -->
+<section class="section-sm">
+  <div class="container">
+    <div style="margin-bottom: 48px; max-width: 720px;">
+      <span class="eyebrow">UNDER THE HOOD</span>
+      <h2 class="display-md" style="margin-top: 12px;">Boring infrastructure.<br/>Audited, multi-region, properly sized.</h2>
+    </div>
+    <div class="specs-grid">
+      <div class="spec">
+        <div class="lbl">UPTIME · TTM</div>
+        <div class="num">99.987<span style="font-family: var(--font-mono); font-style: normal; font-size: 22px;">%</span></div>
+        <div class="sub">Across the EU production region, trailing twelve months. SLA-backed at 99.95% on Scale and above.</div>
+      </div>
+      <div class="spec">
+        <div class="lbl">SOURCES INGESTED · MO</div>
+        <div class="num">3.4<span style="font-family: var(--font-mono); font-style: normal; font-size: 22px;">B</span></div>
+        <div class="sub">Rows landed and surfaced as signals in May 2026. p95 freshness 42ms, p99 240ms.</div>
+      </div>
+      <div class="spec">
+        <div class="lbl">COMPLIANCE</div>
+        <div class="num">SOC 2</div>
+        <div class="sub">Type II, ISO 27001, GDPR DPA. HIPAA on request. Penetration-tested twice a year by NCC Group.</div>
+      </div>
+      <div class="spec">
+        <div class="lbl">REGIONS</div>
+        <div class="num">4</div>
+        <div class="sub">London, Frankfurt, Virginia, Singapore. Customer data is pinned to the region of contract.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== CTA =================== -->
+<section class="cta">
+  <div class="container">
+    <div class="cta-inner">
+      <span class="eyebrow eyebrow-light">EARLY ACCESS</span>
+      <h2 class="display-lg" style="color: var(--paper); margin-top: 16px;">See it on your own data,<br/>by Friday.</h2>
+      <p class="body-lg">Bring one ERP and one warehouse. Aura's team will wire them up in a 45-minute working session and leave you with three live signals you can take to your next operations review.</p>
+      <div class="row">
+        <a href="#" class="btn btn-primary">Book a walkthrough <span style="font-family: var(--font-mono);">→</span></a>
+        <a href="pricing.html" class="btn btn-inverse">See pricing</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== FOOTER =================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="nav-brand" style="margin-bottom: 16px;">
+          <svg viewBox="0 0 40 40" width="24" height="24" fill="none">
+            <circle cx="20" cy="20" r="19" stroke="currentColor" stroke-width="1.2"/>
+            <circle cx="20" cy="20" r="13" stroke="currentColor" stroke-width="1.2"/>
+            <circle cx="20" cy="20" r="7"  stroke="currentColor" stroke-width="1.2"/>
+            <circle cx="27" cy="20" r="3"  fill="#D4F25C"/>
+          </svg>
+          <div style="line-height: 1;"><span class="wm-aura">Aura</span><span class="wm-labs">Labs</span></div>
+        </div>
+        <p class="body" style="font-size: 13px; max-width: 280px;">Real-time intelligence for operations teams. Built in London since 2019.</p>
+      </div>
+      <div>
+        <h6>Product</h6>
+        <ul>
+          <li><a href="product.html#monitor">Monitor</a></li>
+          <li><a href="product.html#connect">Connect</a></li>
+          <li><a href="product.html#forecast">Forecast</a></li>
+          <li><a href="#">Changelog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Resources</h6>
+        <ul>
+          <li><a href="#">Docs</a></li>
+          <li><a href="#">API</a></li>
+          <li><a href="customers.html">Case studies</a></li>
+          <li><a href="#">Status</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Company</h6>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Legal</h6>
+        <ul>
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Terms</a></li>
+          <li><a href="#">Security</a></li>
+          <li><a href="#">DPA</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Aura Labs Ltd. · Registered in England no. 11823402</span>
+      <span style="font-family: var(--font-mono);">aura.co · London · EC2A 4BX</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "slug": "404",
+  "seo": {
+    "title": "Page not found — Aura Labs",
+    "description": "The page you were looking for isn't here. Head back to the homepage or explore the product."
+  },
+  "sections": [
+    {
+      "id": "cta-1",
+      "type": "CtaBanner",
+      "data": {
+        "eyebrow": "404 · page not found",
+        "headline": "## This page isn't on the map.",
+        "body": "The link may be stale, or the page has moved. Head back to the homepage, or take a look at what Aura does.",
+        "primaryCta": { "type": "internal", "slug": "home", "label": "Back to home" },
+        "secondaryCta": { "type": "internal", "slug": "product", "label": "See the product" }
+      }
+    }
+  ]
+}

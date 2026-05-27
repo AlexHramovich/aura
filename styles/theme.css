@@ -1,0 +1,303 @@
+/* ============================================================
+ * Aura Labs — design tokens.
+ * Migrated verbatim from
+ *   design/aura/project/colors_and_type.css
+ * Fonts are loaded via next/font in app/layout.tsx; the family
+ * tokens below reference those CSS variables (the bundle's
+ * Google Fonts @import is intentionally dropped — next/font owns
+ * font loading).
+ *
+ * Palette / surface / spacing / motion tokens live in :root.
+ * The type scale, radii and shadows live in @theme because their
+ * names (--text-*, --radius-*, --shadow-*) ARE the Tailwind utility
+ * namespaces; @theme emits them as :root custom properties too, so
+ * `var(--text-md)` etc. still resolve everywhere. Values are kept
+ * verbatim from the bundle.
+ * ============================================================ */
+
+:root {
+  /* ---------- Core palette ---------- */
+  --ink:        #0E1014;   /* near-black, cool undertone */
+  --paper:      #F4F1EA;   /* warm off-white, default light surface */
+  --white:      #FFFFFF;   /* inputs, elevated panels */
+  --citron:     #D4F25C;   /* signature aura */
+
+  /* Ink scale (neutrals) */
+  --ink-950:    #0E1014;
+  --ink-900:    #16191F;
+  --ink-800:    #21252D;
+  --ink-700:    #353A45;
+  --ink-600:    #5A6172;
+  --ink-500:    #7C8497;
+  --ink-400:    #A1A8B8;
+  --ink-300:    #C5CAD4;
+  --ink-200:    #DDE0E7;
+  --ink-100:    #E8EAEF;
+  --ink-50:     #F1F2F5;
+
+  /* Paper scale (warm neutrals on the cream side) */
+  --paper-100:  #F4F1EA;
+  --paper-200:  #ECE7DB;
+  --paper-300:  #DED7C5;
+
+  /* Citron scale */
+  --citron-300: #E4F58D;
+  --citron-400: #D4F25C;   /* primary citron */
+  --citron-500: #BFE03E;
+  --citron-600: #9EBD28;
+  --citron-700: #6F8519;
+  --citron-glow: rgba(212, 242, 92, 0.45);
+
+  /* ---------- Semantic data colors (muted, never compete with citron) ---------- */
+  --pulse:      #3FA67A;   /* green — healthy signal */
+  --pulse-bg:   #E4F1EA;
+  --flag:       #C97A1D;   /* amber — warning */
+  --flag-bg:    #F6E9D6;
+  --halt:       #C0392B;   /* red — error / breach */
+  --halt-bg:    #F4DDD8;
+  --sapphire:   #2E5BFF;   /* used only in data viz as a second series */
+
+  /* Chart palette (in order — anomaly always citron) */
+  --chart-1:    #D4F25C;   /* citron — the signal */
+  --chart-2:    #3FA67A;
+  --chart-3:    #2E5BFF;
+  --chart-4:    #C97A1D;
+  --chart-5:    #7C8497;
+  --chart-6:    #21252D;
+
+  /* ---------- Semantic surface tokens (light theme) ---------- */
+  --bg:           var(--paper);
+  --bg-elevated:  var(--white);
+  --bg-sunken:    var(--paper-200);
+  --bg-inverse:   var(--ink);
+
+  --fg:           var(--ink);
+  --fg-muted:     var(--ink-600);
+  --fg-subtle:    var(--ink-500);
+  --fg-inverse:   var(--paper);
+
+  --border:       var(--ink-100);
+  --border-strong:var(--ink-200);
+  --border-inverse:var(--ink-800);
+
+  --accent:       var(--citron-400);
+  --accent-fg:    var(--ink);
+  --accent-hover: var(--citron-500);
+
+  /* ---------- Spacing (4px base) ---------- */
+  --space-1:   4px;
+  --space-2:   8px;
+  --space-3:   12px;
+  --space-4:   16px;
+  --space-5:   20px;
+  --space-6:   24px;
+  --space-8:   32px;
+  --space-10:  40px;
+  --space-12:  48px;
+  --space-16:  64px;
+  --space-20:  80px;
+  --space-24:  96px;
+  --space-32:  128px;
+
+  /* ---------- Motion ---------- */
+  --ease:        cubic-bezier(0.2, 0, 0, 1);
+  --dur-micro:   120ms;
+  --dur-fast:    200ms;
+  --dur-base:    400ms;
+  --dur-slow:    800ms;
+
+  /* ---------- Z-index ---------- */
+  --z-base:     1;
+  --z-elevated: 10;
+  --z-nav:      100;
+  --z-modal:    1000;
+  --z-toast:    2000;
+}
+
+/* ---------- Dark theme (opt-in via .theme-dark / [data-theme="dark"]) ----------
+ * Not used by the default Aura pages — dark sections are rendered with
+ * explicit bg-ink / text-paper utilities. Kept for completeness. */
+[data-theme="dark"], .theme-dark {
+  --bg:           var(--ink);
+  --bg-elevated:  var(--ink-900);
+  --bg-sunken:    #08090C;
+  --bg-inverse:   var(--paper);
+
+  --fg:           var(--paper);
+  --fg-muted:     var(--ink-400);
+  --fg-subtle:    var(--ink-500);
+  --fg-inverse:   var(--ink);
+
+  --border:       var(--ink-800);
+  --border-strong:var(--ink-700);
+  --border-inverse:var(--ink-100);
+
+  --accent:       var(--citron-400);
+  --accent-fg:    var(--ink);
+  --accent-hover: var(--citron-300);
+}
+
+@theme {
+  /* ================================================================
+     FONT FAMILY — Tailwind utilities mapped onto next/font variables.
+     font-display = Instrument Serif (italic display),
+     font-body / font-sans = Geist, font-mono = Geist Mono.
+     ================================================================ */
+  --font-body:    var(--font-geist, 'Geist'), -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  --font-sans:    var(--font-geist, 'Geist'), -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  --font-display: var(--font-instrument-serif, 'Instrument Serif'), 'Times New Roman', Georgia, serif;
+  --font-mono:    var(--font-geist-mono, 'Geist Mono'), 'SF Mono', Menlo, Consolas, monospace;
+  --font-essay:   var(--font-instrument-serif, 'Instrument Serif'), Georgia, serif;
+
+  /* ================================================================
+     FONT SIZE — bundle 1.2 modular scale (verbatim px values).
+     ================================================================ */
+  --text-xs: 12px;
+  --text-xs--line-height: 1.35;
+  --text-sm: 14px;
+  --text-sm--line-height: 1.45;
+  --text-base: 15px;
+  --text-base--line-height: 1.55;
+  --text-md: 16px;
+  --text-md--line-height: 1.5;
+  --text-lg: 20px;
+  --text-lg--line-height: 1.5;
+  --text-xl: 24px;
+  --text-xl--line-height: 1.3;
+  --text-2xl: 32px;
+  --text-2xl--line-height: 1.1;
+  --text-3xl: 44px;
+  --text-3xl--line-height: 1.05;
+  --text-4xl: 60px;
+  --text-4xl--line-height: 1.02;
+  --text-4xl--letter-spacing: -0.015em;
+  --text-5xl: 84px;
+  --text-5xl--line-height: 0.98;
+  --text-5xl--letter-spacing: -0.02em;
+  --text-6xl: 120px;
+  --text-6xl--line-height: 0.96;
+  --text-6xl--letter-spacing: -0.02em;
+
+  /* Display aliases consumed by styles/typography.css prose rules. */
+  --text-display-xs: 32px;
+  --text-display-xs--line-height: 1.1;
+  --text-display-sm: 44px;
+  --text-display-sm--line-height: 1.05;
+  --text-display-md: 60px;
+  --text-display-md--line-height: 1.02;
+  --text-display-md--letter-spacing: -0.015em;
+  --text-display-lg: 84px;
+  --text-display-lg--line-height: 0.98;
+  --text-display-lg--letter-spacing: -0.02em;
+  --text-display-xl: 120px;
+  --text-display-xl--line-height: 0.96;
+  --text-display-xl--letter-spacing: -0.02em;
+
+  /* ================================================================
+     LAYOUT — 1240px fixed design width.
+     ================================================================ */
+  --max-width-container: 1240px;
+  --max-width-container-narrow: 720px;
+  --max-width-container-default: 1080px;
+  --max-width-container-wide: 1240px;
+
+  --breakpoint-xxs: 320px;
+  --breakpoint-xs: 600px;
+
+  /* ================================================================
+     RADIUS (verbatim from bundle)
+     ================================================================ */
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-DEFAULT: 6px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-xl: 10px;
+  --radius-2xl: 10px;
+  --radius-full: 999px;
+
+  /* ================================================================
+     SHADOW (verbatim from bundle)
+     ================================================================ */
+  --shadow-lift: 0 1px 2px rgba(14,16,20,0.06), 0 4px 12px rgba(14,16,20,0.04);
+  --shadow-float: 0 24px 60px -20px rgba(14,16,20,0.18), 0 2px 6px rgba(14,16,20,0.06);
+
+  /* ================================================================
+     ANIMATION
+     ================================================================ */
+  --animate-aura-pulse: aura-pulse 2.4s var(--ease) infinite;
+  @keyframes aura-pulse {
+    0%, 100% { transform: scale(1); opacity: 0.35; }
+    50%      { transform: scale(1.08); opacity: 0.6; }
+  }
+
+  /* ================================================================
+     COLOR — Aura-native palette exposed as Tailwind utilities.
+     ================================================================ */
+  --color-transparent: rgb(0 0 0 / 0);
+  --color-white: var(--white);
+  --color-black: #000000;
+
+  --color-ink: var(--ink);
+  --color-ink-950: var(--ink-950);
+  --color-ink-900: var(--ink-900);
+  --color-ink-800: var(--ink-800);
+  --color-ink-700: var(--ink-700);
+  --color-ink-600: var(--ink-600);
+  --color-ink-500: var(--ink-500);
+  --color-ink-400: var(--ink-400);
+  --color-ink-300: var(--ink-300);
+  --color-ink-200: var(--ink-200);
+  --color-ink-100: var(--ink-100);
+  --color-ink-50: var(--ink-50);
+
+  --color-paper: var(--paper);
+  --color-paper-100: var(--paper-100);
+  --color-paper-200: var(--paper-200);
+  --color-paper-300: var(--paper-300);
+
+  --color-citron: var(--citron);
+  --color-citron-300: var(--citron-300);
+  --color-citron-400: var(--citron-400);
+  --color-citron-500: var(--citron-500);
+  --color-citron-600: var(--citron-600);
+  --color-citron-700: var(--citron-700);
+
+  --color-pulse: var(--pulse);
+  --color-pulse-bg: var(--pulse-bg);
+  --color-flag: var(--flag);
+  --color-flag-bg: var(--flag-bg);
+  --color-halt: var(--halt);
+  --color-halt-bg: var(--halt-bg);
+  --color-sapphire: var(--sapphire);
+
+  /* Semantic surface utilities */
+  --color-bg: var(--bg);
+  --color-bg-elevated: var(--bg-elevated);
+  --color-bg-sunken: var(--bg-sunken);
+  --color-bg-inverse: var(--bg-inverse);
+  --color-fg: var(--fg);
+  --color-fg-muted: var(--fg-muted);
+  --color-fg-subtle: var(--fg-subtle);
+  --color-fg-inverse: var(--fg-inverse);
+  --color-border-default: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-border-inverse: var(--border-inverse);
+  --color-accent: var(--accent);
+  --color-accent-fg: var(--accent-fg);
+  --color-accent-hover: var(--accent-hover);
+
+  /* ================================================================
+     SEMANTIC ALIASES — consumed by styles/typography.css prose rules.
+     Re-pointed to the Aura palette.
+     ================================================================ */
+  --color-text-primary: var(--fg);
+  --color-text-secondary: var(--fg-muted);
+  --color-text-tertiary: var(--fg-subtle);
+  --color-text-brand-primary: var(--citron-700);
+  --color-border-primary: var(--border);
+  --color-border-secondary: var(--border);
+  --color-border-brand: var(--ink);
+  --color-bg-brand-primary: var(--paper-200);
+  --color-focus-ring: var(--ink);
+}

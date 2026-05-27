@@ -1,0 +1,138 @@
+{
+  "slug": "product",
+  "seo": {
+    "title": "Product — Aura Labs",
+    "description": "Three modules, one operating picture. Monitor live data, connect what you already run, and publish forecasts back into the same view your team is already watching."
+  },
+  "sections": [
+    {
+      "id": "subhero-1",
+      "type": "SubHero",
+      "data": {
+        "eyebrow": "The platform · 2026.2",
+        "headline": "# Operations, observed.",
+        "lead": "Three modules, one operating picture. Monitor live data, connect what you already run, and publish forecasts back into the same view your team is already watching.",
+        "metaRows": [
+          { "_id": "meta-1", "label": "Release", "value": "2026.2 · 12 May" },
+          { "_id": "meta-2", "label": "Uptime · TTM", "value": "99.987%" },
+          { "_id": "meta-3", "label": "Regions", "value": "EU · UK · US · SG" },
+          { "_id": "meta-4", "label": "Compliance", "value": "SOC 2 · ISO 27001" }
+        ]
+      }
+    },
+    {
+      "id": "module-monitor",
+      "type": "ProductModule",
+      "data": {
+        "eyebrow": "01 · Monitor",
+        "headline": "## The control room your team already wanted.",
+        "body": "Pulse is a live operating picture for every team that touches money or movement. Streaming KPIs, audit-grade history, anomaly callouts. The page never reloads — values just change.",
+        "bullets": [
+          { "_id": "b-1", "label": "Freshness", "text": "**42ms p95** across 9 streaming sources. Sub-second on every supported feed." },
+          { "_id": "b-2", "label": "History", "text": "Audit-grade, append-only event store. Replay any KPI to any minute since onboarding." },
+          { "_id": "b-3", "label": "Alerting", "text": "Routes to Slack, PagerDuty, Opsgenie, MS Teams, or a webhook. Quiet hours respected per team." },
+          { "_id": "b-4", "label": "Annotations", "text": "Pin context to any movement — release notes, incidents, weather, fuel prices. The next analyst sees the story." }
+        ],
+        "cta": { "type": "external", "url": "#", "label": "Open the Monitor docs" },
+        "visual": "monitor",
+        "imageSide": "right"
+      }
+    },
+    {
+      "id": "module-connect",
+      "type": "ProductModule",
+      "data": {
+        "eyebrow": "02 · Connect",
+        "headline": "## Plug in to the systems you already run.",
+        "body": "82 first-party connectors, with the boring parts handled — schema mapping, drift detection, watermarks, reverse-ETL. Add a source in the morning; see it on the dashboard before lunch.",
+        "bullets": [
+          { "_id": "b-1", "label": "Latency", "text": "**Sub-second** on Kafka, Kinesis, Postgres CDC, and supported broker feeds." },
+          { "_id": "b-2", "label": "Drift", "text": "Schema changes flagged, never silently dropped. One-click reconcile, with downstream impact preview." },
+          { "_id": "b-3", "label": "Residency", "text": "Data stays in EU, UK, US or SG by configuration — single-tenant deploys on request." },
+          { "_id": "b-4", "label": "SDK", "text": "Custom sources in 30 lines of Python or TypeScript. The connector you write looks like the ones Aura ships." }
+        ],
+        "cta": { "type": "external", "url": "#", "label": "Browse all 82 connectors" },
+        "visual": "connect",
+        "imageSide": "left"
+      }
+    },
+    {
+      "id": "module-forecast",
+      "type": "ProductModule",
+      "data": {
+        "eyebrow": "03 · Forecast",
+        "headline": "## Models the planning team can build themselves.",
+        "body": "A visual model builder for demand, anomaly, ETA and cash-flow forecasting. Drop in features, pick a target, run on managed compute. Publish the output as a live signal back into Pulse.",
+        "bullets": [
+          { "_id": "b-1", "label": "Accuracy", "text": "**4.2% median MAPE** across 1,400+ production models. Backtest every change before deploy." },
+          { "_id": "b-2", "label": "Compute", "text": "Managed CPU and GPU pools. A 90-day backtest on 18 months of order history runs in under two minutes." },
+          { "_id": "b-3", "label": "Versioning", "text": "Every model is git-backed. Diff features, parameters and metrics between runs. Roll back in one click." },
+          { "_id": "b-4", "label": "Explainability", "text": "SHAP plots, partial-dependence views, and a plain-English summary auto-generated for each forecast." }
+        ],
+        "cta": { "type": "external", "url": "#", "label": "Open the Forecast docs" },
+        "visual": "forecast",
+        "imageSide": "right"
+      }
+    },
+    {
+      "id": "connectors-1",
+      "type": "ConnectorWall",
+      "data": {
+        "eyebrow": "Connectors",
+        "headline": "## Eighty-two ways in. Fourteen more this quarter.",
+        "cta": { "type": "external", "url": "#", "label": "See the full directory" },
+        "connectors": [
+          { "_id": "c-1", "glyph": "S", "glyphStyle": "serif", "name": "SAP S/4HANA", "meta": "erp · streaming" },
+          { "_id": "c-2", "glyph": "O", "glyphStyle": "serif", "name": "Oracle Fusion", "meta": "erp · streaming" },
+          { "_id": "c-3", "glyph": "N", "glyphStyle": "serif", "name": "NetSuite", "meta": "erp · polling" },
+          { "_id": "c-4", "glyph": "SF", "glyphStyle": "mono", "name": "Snowflake", "meta": "warehouse" },
+          { "_id": "c-5", "glyph": "BQ", "glyphStyle": "mono", "name": "BigQuery", "meta": "warehouse" },
+          { "_id": "c-6", "glyph": "DB", "glyphStyle": "mono", "name": "Databricks", "meta": "warehouse" },
+          { "_id": "c-7", "glyph": "P", "glyphStyle": "serif", "name": "Postgres CDC", "meta": "db · live" },
+          { "_id": "c-8", "glyph": "MY", "glyphStyle": "mono", "name": "MySQL CDC", "meta": "db · live" },
+          { "_id": "c-9", "glyph": "K", "glyphStyle": "serif", "name": "Kafka", "meta": "stream" },
+          { "_id": "c-10", "glyph": "KN", "glyphStyle": "mono", "name": "Kinesis", "meta": "stream" },
+          { "_id": "c-11", "glyph": "B", "glyphStyle": "serif", "name": "Bloomberg B-Pipe", "meta": "market data" },
+          { "_id": "c-12", "glyph": "R", "glyphStyle": "serif", "name": "Refinitiv Elektron", "meta": "market data" },
+          { "_id": "c-13", "glyph": "E", "glyphStyle": "serif", "name": "ECB FX", "meta": "reference" },
+          { "_id": "c-14", "glyph": "S", "glyphStyle": "serif", "name": "Stripe", "meta": "payments" },
+          { "_id": "c-15", "glyph": "A", "glyphStyle": "serif", "name": "Adyen", "meta": "payments" },
+          { "_id": "c-16", "glyph": "S", "glyphStyle": "serif", "name": "Salesforce", "meta": "crm" },
+          { "_id": "c-17", "glyph": "H", "glyphStyle": "serif", "name": "HubSpot", "meta": "crm" },
+          { "_id": "c-18", "glyph": "Z", "glyphStyle": "serif", "name": "Zendesk", "meta": "support" },
+          { "_id": "c-19", "glyph": "M", "glyphStyle": "serif", "name": "Manhattan WMS", "meta": "warehouse" },
+          { "_id": "c-20", "glyph": "B", "glyphStyle": "serif", "name": "Blue Yonder", "meta": "planning" },
+          { "_id": "c-21", "glyph": "C", "glyphStyle": "serif", "name": "Coupa", "meta": "procurement" },
+          { "_id": "c-22", "glyph": "W", "glyphStyle": "serif", "name": "Workday", "meta": "hr · finance" },
+          { "_id": "c-23", "glyph": "+59", "glyphStyle": "mono", "name": "Browse all", "meta": "directory" },
+          { "_id": "c-24", "glyph": "·", "glyphStyle": "serif", "name": "Custom SDK", "meta": "python · ts" }
+        ]
+      }
+    },
+    {
+      "id": "specs-1",
+      "type": "SpecsStrip",
+      "data": {
+        "eyebrow": "Under the hood",
+        "headline": "## Boring infrastructure. Audited, multi-region, properly sized.",
+        "specs": [
+          { "_id": "s-1", "label": "Uptime · TTM", "value": "99.987%", "sub": "Across the EU production region, trailing twelve months. SLA-backed at 99.95% on Scale and above." },
+          { "_id": "s-2", "label": "Sources ingested · mo", "value": "3.4B", "sub": "Rows landed and surfaced as signals in May 2026. p95 freshness 42ms, p99 240ms." },
+          { "_id": "s-3", "label": "Compliance", "value": "SOC 2", "sub": "Type II, ISO 27001, GDPR DPA. HIPAA on request. Penetration-tested twice a year by NCC Group." },
+          { "_id": "s-4", "label": "Regions", "value": "4", "sub": "London, Frankfurt, Virginia, Singapore. Customer data is pinned to the region of contract." }
+        ]
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "CtaBanner",
+      "data": {
+        "eyebrow": "Early access",
+        "headline": "## See it on your own data, by Friday.",
+        "body": "Bring one ERP and one warehouse. Aura's team will wire them up in a 45-minute working session and leave you with three live signals you can take to your next operations review.",
+        "primaryCta": { "type": "external", "url": "#", "label": "Book a walkthrough" },
+        "secondaryCta": { "type": "internal", "slug": "pricing", "label": "See pricing" }
+      }
+    }
+  ]
+}

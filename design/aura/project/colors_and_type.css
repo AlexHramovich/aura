@@ -1,0 +1,291 @@
+/* ============================================================
+   Aura Labs — colors_and_type.css
+   Import first. Provides design tokens + @font-face for Geist,
+   Geist Mono, Instrument Serif via Google Fonts.
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap');
+
+:root {
+  /* ---------- Core palette ---------- */
+  --ink:        #0E1014;   /* near-black, cool undertone */
+  --paper:      #F4F1EA;   /* warm off-white, default light surface */
+  --white:      #FFFFFF;   /* inputs, elevated panels */
+  --citron:     #D4F25C;   /* signature aura */
+
+  /* Ink scale (neutrals) */
+  --ink-950:    #0E1014;
+  --ink-900:    #16191F;
+  --ink-800:    #21252D;
+  --ink-700:    #353A45;
+  --ink-600:    #5A6172;
+  --ink-500:    #7C8497;
+  --ink-400:    #A1A8B8;
+  --ink-300:    #C5CAD4;
+  --ink-200:    #DDE0E7;
+  --ink-100:    #E8EAEF;
+  --ink-50:     #F1F2F5;
+
+  /* Paper scale (warm neutrals on the cream side) */
+  --paper-100:  #F4F1EA;
+  --paper-200:  #ECE7DB;
+  --paper-300:  #DED7C5;
+
+  /* Citron scale */
+  --citron-300: #E4F58D;
+  --citron-400: #D4F25C;   /* primary citron */
+  --citron-500: #BFE03E;
+  --citron-600: #9EBD28;
+  --citron-700: #6F8519;
+  --citron-glow: rgba(212, 242, 92, 0.45);
+
+  /* ---------- Semantic data colors (muted, never compete with citron) ---------- */
+  --pulse:      #3FA67A;   /* green — healthy signal */
+  --pulse-bg:   #E4F1EA;
+  --flag:       #C97A1D;   /* amber — warning */
+  --flag-bg:    #F6E9D6;
+  --halt:       #C0392B;   /* red — error / breach */
+  --halt-bg:    #F4DDD8;
+  --sapphire:   #2E5BFF;   /* used only in data viz as a second series */
+
+  /* Chart palette (in order — anomaly always citron) */
+  --chart-1:    #D4F25C;   /* citron — the signal */
+  --chart-2:    #3FA67A;
+  --chart-3:    #2E5BFF;
+  --chart-4:    #C97A1D;
+  --chart-5:    #7C8497;
+  --chart-6:    #21252D;
+
+  /* ---------- Semantic surface tokens (light theme) ---------- */
+  --bg:           var(--paper);
+  --bg-elevated:  var(--white);
+  --bg-sunken:    var(--paper-200);
+  --bg-inverse:   var(--ink);
+
+  --fg:           var(--ink);
+  --fg-muted:     var(--ink-600);
+  --fg-subtle:    var(--ink-500);
+  --fg-inverse:   var(--paper);
+
+  --border:       var(--ink-100);
+  --border-strong:var(--ink-200);
+  --border-inverse:var(--ink-800);
+
+  --accent:       var(--citron-400);
+  --accent-fg:    var(--ink);
+  --accent-hover: var(--citron-500);
+
+  /* ---------- Spacing (4px base) ---------- */
+  --space-1:   4px;
+  --space-2:   8px;
+  --space-3:   12px;
+  --space-4:   16px;
+  --space-5:   20px;
+  --space-6:   24px;
+  --space-8:   32px;
+  --space-10:  40px;
+  --space-12:  48px;
+  --space-16:  64px;
+  --space-20:  80px;
+  --space-24:  96px;
+  --space-32:  128px;
+
+  /* ---------- Radii ---------- */
+  --radius-0:    0px;
+  --radius-sm:   4px;     /* inputs */
+  --radius-md:   6px;     /* cards, default */
+  --radius-lg:   10px;    /* modals, large surfaces */
+  --radius-pill: 999px;
+
+  /* ---------- Shadows ---------- */
+  --shadow-lift:  0 1px 2px rgba(14,16,20,0.06), 0 4px 12px rgba(14,16,20,0.04);
+  --shadow-float: 0 24px 60px -20px rgba(14,16,20,0.18), 0 2px 6px rgba(14,16,20,0.06);
+  --shadow-focus: 0 0 0 2px var(--paper), 0 0 0 4px var(--citron-400);
+
+  /* ---------- Type families ---------- */
+  --font-display: 'Instrument Serif', 'Times New Roman', Georgia, serif;
+  --font-sans:    'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  --font-mono:    'Geist Mono', 'SF Mono', Menlo, Consolas, monospace;
+
+  /* ---------- Type scale (1.2 modular) ---------- */
+  --text-xs:   12px;
+  --text-sm:   14px;
+  --text-base: 15px;
+  --text-md:   16px;
+  --text-lg:   20px;
+  --text-xl:   24px;
+  --text-2xl:  32px;
+  --text-3xl:  44px;
+  --text-4xl:  60px;
+  --text-5xl:  84px;
+  --text-6xl:  120px;
+
+  /* ---------- Motion ---------- */
+  --ease:        cubic-bezier(0.2, 0, 0, 1);
+  --dur-micro:   120ms;
+  --dur-fast:    200ms;
+  --dur-base:    400ms;
+  --dur-slow:    800ms;
+
+  /* ---------- Z-index ---------- */
+  --z-base:     1;
+  --z-elevated: 10;
+  --z-nav:      100;
+  --z-modal:    1000;
+  --z-toast:    2000;
+}
+
+/* ---------- Dark theme ---------- */
+[data-theme="dark"], .theme-dark {
+  --bg:           var(--ink);
+  --bg-elevated:  var(--ink-900);
+  --bg-sunken:    #08090C;
+  --bg-inverse:   var(--paper);
+
+  --fg:           var(--paper);
+  --fg-muted:     var(--ink-400);
+  --fg-subtle:    var(--ink-500);
+  --fg-inverse:   var(--ink);
+
+  --border:       var(--ink-800);
+  --border-strong:var(--ink-700);
+  --border-inverse:var(--ink-100);
+
+  --accent:       var(--citron-400);
+  --accent-fg:    var(--ink);
+  --accent-hover: var(--citron-300);
+
+  --shadow-lift:  0 1px 2px rgba(0,0,0,0.4), 0 4px 12px rgba(0,0,0,0.3);
+  --shadow-float: 0 24px 60px -20px rgba(0,0,0,0.6), 0 2px 6px rgba(0,0,0,0.4);
+  --shadow-focus: 0 0 0 2px var(--ink), 0 0 0 4px var(--citron-400);
+}
+
+/* ============================================================
+   Semantic type rules
+   ============================================================ */
+
+html, body {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.5;
+  color: var(--fg);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: 'ss01', 'cv11';
+}
+
+h1, h2, h3, .display, .headline {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: -0.01em;
+  line-height: 1.02;
+  color: var(--fg);
+  text-wrap: balance;
+  margin: 0;
+}
+
+h1, .display-xl {
+  font-size: var(--text-5xl);
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+}
+
+h2, .display-lg {
+  font-size: var(--text-3xl);
+  line-height: 1.04;
+}
+
+h3, .display-md {
+  font-size: var(--text-2xl);
+  line-height: 1.1;
+}
+
+h4, .heading {
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-weight: 500;
+  font-size: var(--text-lg);
+  line-height: 1.3;
+  letter-spacing: -0.005em;
+  color: var(--fg);
+  margin: 0;
+}
+
+h5, .subheading {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: var(--text-md);
+  line-height: 1.4;
+  color: var(--fg);
+  margin: 0;
+}
+
+p, .body {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.55;
+  color: var(--fg);
+  text-wrap: pretty;
+}
+
+.body-lg {
+  font-size: var(--text-lg);
+  line-height: 1.5;
+  color: var(--fg-muted);
+}
+
+.body-sm {
+  font-size: var(--text-sm);
+  line-height: 1.45;
+}
+
+.caption, .meta {
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  line-height: 1.35;
+  color: var(--fg-subtle);
+}
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--fg-subtle);
+}
+
+code, .mono, .tabular {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  font-variant-numeric: tabular-nums;
+}
+
+.num, .data-num {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum';
+}
+
+.aura-glow {
+  position: relative;
+}
+.aura-glow::before {
+  content: '';
+  position: absolute;
+  inset: -40%;
+  background: radial-gradient(circle at 50% 50%, var(--citron-glow) 0%, transparent 60%);
+  filter: blur(40px);
+  z-index: -1;
+  pointer-events: none;
+}
+
+@keyframes aura-pulse {
+  0%, 100% { transform: scale(1); opacity: 0.35; }
+  50%      { transform: scale(1.08); opacity: 0.6; }
+}
+.aura-pulse {
+  animation: aura-pulse 2.4s var(--ease) infinite;
+}

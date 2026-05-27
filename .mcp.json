@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agntcms": {
+      "command": "node",
+      "args": [".claude-plugin/channel/server.mjs"]
+    }
+  }
+}

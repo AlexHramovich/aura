@@ -1,0 +1,103 @@
+{
+  "slug": "home",
+  "seo": {
+    "title": "Aura Labs — Real-time intelligence for operations teams",
+    "description": "Aura connects to your ERP, your warehouse, your trading desk — and surfaces the signals that matter. Built for operations teams in finance, logistics, and supply chain."
+  },
+  "sections": [
+    {
+      "id": "hero-1",
+      "type": "Hero",
+      "data": {
+        "eyebrow": "Real-time intelligence · for operations",
+        "headline": "# A quiet signal, through the noise.",
+        "lead": "Aura connects to your ERP, your warehouse, your trading desk — and surfaces the signals that matter. Built for operations teams in finance, logistics, and supply chain. No engineers required.",
+        "primaryCta": { "type": "external", "url": "#", "label": "Book a walkthrough" },
+        "secondaryCta": { "type": "internal", "slug": "product", "label": "See the product" }
+      }
+    },
+    {
+      "id": "logos-1",
+      "type": "LogoStrip",
+      "data": {
+        "label": "In production at",
+        "meta": "",
+        "layout": "strip",
+        "logos": [
+          { "_id": "logo-1", "name": "Maersk", "style": "serif" },
+          { "_id": "logo-2", "name": "LLOYDS", "style": "sans" },
+          { "_id": "logo-3", "name": "DHL · GROUP", "style": "mono" },
+          { "_id": "logo-4", "name": "Ocado", "style": "serif" },
+          { "_id": "logo-5", "name": "ABN·AMRO", "style": "sans" },
+          { "_id": "logo-6", "name": "EUREX", "style": "mono" }
+        ]
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "FeatureGrid",
+      "data": {
+        "eyebrow": "The platform",
+        "headline": "## Three modules. One operating picture.",
+        "lead": "Aura replaces the brittle hand-rolled scripts and overnight BI extracts your team has been patching together since 2018.",
+        "features": [
+          {
+            "_id": "feat-1",
+            "num": "01 · Monitor",
+            "title": "### See every signal, the moment it moves.",
+            "body": "Streaming dashboards over your ERP, warehouse and OLTP systems. Sub-second latency, audit-grade history. Alerts route to Slack, PagerDuty, or your on-call rota.",
+            "statValue": "42ms",
+            "statLabel": "p95 freshness across 9 sources",
+            "link": { "type": "internal", "slug": "product", "label": "Explore Monitor" }
+          },
+          {
+            "_id": "feat-2",
+            "num": "02 · Connect",
+            "title": "### Plug in to what you already run.",
+            "body": "82 first-party connectors — SAP, Oracle, NetSuite, Snowflake, Postgres, Kafka, ECB and Bloomberg feeds. Schema mapping, drift detection, and reverse-ETL out of the box.",
+            "statValue": "82",
+            "statLabel": "connectors · 14 added this quarter",
+            "link": { "type": "internal", "slug": "product", "label": "Explore Connect" }
+          },
+          {
+            "_id": "feat-3",
+            "num": "03 · Forecast",
+            "title": "### Build models in an afternoon.",
+            "body": "A visual model builder for demand, anomaly, ETA and cash-flow forecasting. Run on managed compute, version with your code, publish as a live signal back into Pulse.",
+            "statValue": "4.2%",
+            "statLabel": "median MAPE · 1,400+ production models",
+            "link": { "type": "internal", "slug": "product", "label": "Explore Forecast" }
+          }
+        ]
+      }
+    },
+    {
+      "id": "case-1",
+      "type": "CaseHighlight",
+      "data": {
+        "eyebrow": "Case study · logistics",
+        "headline": "## Maersk Northern Europe cut stockout incidents by 64%.",
+        "quote": "One signal — a custom anomaly model wired to inventory feeds across 41 ports. Built in an afternoon, by the planning team. No engineers.",
+        "byline": "— Anders Lindqvist, Director of Planning · Maersk EMEA",
+        "cta": { "type": "internal", "slug": "customers", "label": "Read the full story" },
+        "stats": [
+          { "_id": "stat-1", "value": "64% ▼", "label": "Stockout incidents, EMEA, year-on-year" },
+          { "_id": "stat-2", "value": "11→3", "label": "Days to close monthly inventory report" },
+          { "_id": "stat-3", "value": "£8.2M", "label": "Working capital released, six months" },
+          { "_id": "stat-4", "value": "41", "label": "Ports streaming into one operating view" }
+        ]
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "CtaBanner",
+      "data": {
+        "eyebrow": "Early access",
+        "headline": "## See it on your own data, by Friday.",
+        "body": "Bring one ERP and one warehouse. Aura's team will wire them up in a 45-minute working session and leave you with three live signals you can take to your next operations review.",
+        "primaryCta": { "type": "external", "url": "#", "label": "Book a walkthrough" },
+        "secondaryCta": { "type": "external", "url": "#", "label": "Read the docs" }
+      }
+    }
+  ]
+}

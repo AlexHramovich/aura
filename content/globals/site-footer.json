@@ -1,0 +1,53 @@
+{
+  "name": "site-footer",
+  "type": "SiteFooter",
+  "data": {
+    "brandPrimary": "Aura",
+    "brandSecondary": "Labs",
+    "tagline": "Real-time intelligence for operations teams. Built in London since 2019.",
+    "columns": [
+      {
+        "_id": "col-product",
+        "heading": "Product",
+        "links": [
+          { "_id": "l-1", "link": { "type": "internal", "slug": "product", "label": "Monitor" } },
+          { "_id": "l-2", "link": { "type": "internal", "slug": "product", "label": "Connect" } },
+          { "_id": "l-3", "link": { "type": "internal", "slug": "product", "label": "Forecast" } },
+          { "_id": "l-4", "link": { "type": "external", "url": "#", "label": "Changelog" } }
+        ]
+      },
+      {
+        "_id": "col-resources",
+        "heading": "Resources",
+        "links": [
+          { "_id": "l-1", "link": { "type": "external", "url": "#", "label": "Docs" } },
+          { "_id": "l-2", "link": { "type": "external", "url": "#", "label": "API" } },
+          { "_id": "l-3", "link": { "type": "internal", "slug": "customers", "label": "Case studies" } },
+          { "_id": "l-4", "link": { "type": "external", "url": "#", "label": "Status" } }
+        ]
+      },
+      {
+        "_id": "col-company",
+        "heading": "Company",
+        "links": [
+          { "_id": "l-1", "link": { "type": "external", "url": "#", "label": "About" } },
+          { "_id": "l-2", "link": { "type": "external", "url": "#", "label": "Careers" } },
+          { "_id": "l-3", "link": { "type": "external", "url": "#", "label": "Press" } },
+          { "_id": "l-4", "link": { "type": "external", "url": "#", "label": "Contact" } }
+        ]
+      },
+      {
+        "_id": "col-legal",
+        "heading": "Legal",
+        "links": [
+          { "_id": "l-1", "link": { "type": "external", "url": "#", "label": "Privacy" } },
+          { "_id": "l-2", "link": { "type": "external", "url": "#", "label": "Terms" } },
+          { "_id": "l-3", "link": { "type": "external", "url": "#", "label": "Security" } },
+          { "_id": "l-4", "link": { "type": "external", "url": "#", "label": "DPA" } }
+        ]
+      }
+    ],
+    "copyright": "© 2026 Aura Labs Ltd. · Registered in England no. 11823402",
+    "locationLine": "aura.co · London · EC2A 4BX"
+  }
+}

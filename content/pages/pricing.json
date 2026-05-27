@@ -1,0 +1,234 @@
+{
+  "slug": "pricing",
+  "seo": {
+    "title": "Pricing — Aura Labs",
+    "description": "Priced by signals, not by seats. Add the whole operations team without thinking about it. Pay only for the data sources and signals you run in production."
+  },
+  "sections": [
+    {
+      "id": "subhero-1",
+      "type": "SubHero",
+      "data": {
+        "eyebrow": "Pricing · updated May 2026",
+        "headline": "# Priced by signals, not by seats.",
+        "lead": "Add the whole operations team without thinking about it. Pay only for the data sources and signals you run in production. Annual contracts, no per-user creep, no overage surprises.",
+        "metaRows": [
+          { "_id": "meta-1", "label": "Billing", "value": "GBP · USD · EUR" },
+          { "_id": "meta-2", "label": "Term", "value": "12-month annual" },
+          { "_id": "meta-3", "label": "Seats", "value": "Unlimited, every plan" },
+          { "_id": "meta-4", "label": "Overage", "value": "Soft cap · alerted" }
+        ]
+      }
+    },
+    {
+      "id": "tiers-1",
+      "type": "PricingTiers",
+      "data": {
+        "eyebrow": "The plans",
+        "headline": "## Three tiers. Move between them anytime.",
+        "saveNote": "Annual · save 17%",
+        "tiers": [
+          {
+            "_id": "tier-studio",
+            "eyebrow": "Starter",
+            "name": "Studio",
+            "description": "For teams piloting their first three signals, end-to-end.",
+            "priceAnnual": "£1,800",
+            "priceMonthly": "£2,160",
+            "priceSub": "/ month · billed annually",
+            "featured": false,
+            "features": [
+              { "_id": "f-1", "text": "3 active signals" },
+              { "_id": "f-2", "text": "2 data sources" },
+              { "_id": "f-3", "text": "Unlimited seats" },
+              { "_id": "f-4", "text": "7-day audit history" },
+              { "_id": "f-5", "text": "Community support" }
+            ],
+            "cta": { "type": "external", "url": "#", "label": "Start a 30-day trial" }
+          },
+          {
+            "_id": "tier-scale",
+            "eyebrow": "Most chosen",
+            "name": "Scale",
+            "description": "For operations teams running production signals across regions.",
+            "priceAnnual": "£6,400",
+            "priceMonthly": "£7,680",
+            "priceSub": "/ month · billed annually",
+            "featured": true,
+            "features": [
+              { "_id": "f-1", "text": "50 active signals" },
+              { "_id": "f-2", "text": "Unlimited connectors" },
+              { "_id": "f-3", "text": "Model builder · managed compute" },
+              { "_id": "f-4", "text": "365-day audit history" },
+              { "_id": "f-5", "text": "SOC 2 + audit log export" },
+              { "_id": "f-6", "text": "Dedicated Solutions Engineer" }
+            ],
+            "cta": { "type": "external", "url": "#", "label": "Book a walkthrough" }
+          },
+          {
+            "_id": "tier-enterprise",
+            "eyebrow": "For large estates",
+            "name": "Enterprise",
+            "description": "For multi-entity organisations with private-cloud requirements.",
+            "priceAnnual": "Bespoke",
+            "priceMonthly": "Bespoke",
+            "priceSub": "",
+            "featured": false,
+            "features": [
+              { "_id": "f-1", "text": "Unlimited signals + connectors" },
+              { "_id": "f-2", "text": "Single-tenant or VPC deploy" },
+              { "_id": "f-3", "text": "7-year audit retention" },
+              { "_id": "f-4", "text": "Data residency · EU / UK / US / SG" },
+              { "_id": "f-5", "text": "HIPAA, ISO 27001" },
+              { "_id": "f-6", "text": "24/7 named support · 15-min SLA" }
+            ],
+            "cta": { "type": "external", "url": "#", "label": "Talk to sales" }
+          }
+        ]
+      }
+    },
+    {
+      "id": "compare-1",
+      "type": "CompareTable",
+      "data": {
+        "eyebrow": "Compare",
+        "headline": "## Every limit, in one table.",
+        "columns": [
+          { "_id": "col-1", "name": "Studio", "price": "£1,800 /mo", "sub": "Pilot, single team", "spotlight": false },
+          { "_id": "col-2", "name": "Scale", "price": "£6,400 /mo", "sub": "Production, multi-team", "spotlight": true },
+          { "_id": "col-3", "name": "Enterprise", "price": "Bespoke", "sub": "Multi-entity, regulated", "spotlight": false }
+        ],
+        "groups": [
+          {
+            "_id": "g-platform",
+            "name": "Platform",
+            "rows": [
+              { "_id": "r-1", "feature": "Active signals", "c1": "3", "c2": "50", "c3": "Unlimited" },
+              { "_id": "r-2", "feature": "Data sources", "c1": "2", "c2": "Unlimited", "c3": "Unlimited" },
+              { "_id": "r-3", "feature": "Seats", "c1": "Unlimited", "c2": "Unlimited", "c3": "Unlimited" },
+              { "_id": "r-4", "feature": "Audit history", "c1": "7 days", "c2": "365 days", "c3": "7 years" },
+              { "_id": "r-5", "feature": "p95 freshness SLA", "c1": "—", "c2": "250ms", "c3": "100ms" }
+            ]
+          },
+          {
+            "_id": "g-connect",
+            "name": "Connect",
+            "rows": [
+              { "_id": "r-1", "feature": "First-party connectors (82)", "c1": "✓", "c2": "✓", "c3": "✓" },
+              { "_id": "r-2", "feature": "Custom-source SDK", "c1": "—", "c2": "✓", "c3": "✓" },
+              { "_id": "r-3", "feature": "Reverse-ETL (Snowflake, BQ)", "c1": "—", "c2": "✓", "c3": "✓" },
+              { "_id": "r-4", "feature": "Schema drift alerts", "c1": "✓", "c2": "✓", "c3": "✓" }
+            ]
+          },
+          {
+            "_id": "g-forecast",
+            "name": "Forecast",
+            "rows": [
+              { "_id": "r-1", "feature": "Visual model builder", "c1": "—", "c2": "✓", "c3": "✓" },
+              { "_id": "r-2", "feature": "Managed CPU compute", "c1": "—", "c2": "200 hr / mo", "c3": "Custom" },
+              { "_id": "r-3", "feature": "Managed GPU compute", "c1": "—", "c2": "Add-on", "c3": "Included" },
+              { "_id": "r-4", "feature": "Git-backed model versioning", "c1": "—", "c2": "✓", "c3": "✓" }
+            ]
+          },
+          {
+            "_id": "g-security",
+            "name": "Security & support",
+            "rows": [
+              { "_id": "r-1", "feature": "SOC 2 Type II", "c1": "✓", "c2": "✓", "c3": "✓" },
+              { "_id": "r-2", "feature": "SSO · SAML / OIDC", "c1": "—", "c2": "✓", "c3": "✓" },
+              { "_id": "r-3", "feature": "Audit log export", "c1": "—", "c2": "✓", "c3": "✓" },
+              { "_id": "r-4", "feature": "Data residency choice", "c1": "EU only", "c2": "EU · UK · US", "c3": "EU · UK · US · SG" },
+              { "_id": "r-5", "feature": "Single-tenant / VPC deploy", "c1": "—", "c2": "—", "c3": "✓" },
+              { "_id": "r-6", "feature": "Support", "c1": "Community", "c2": "Solutions Engineer", "c3": "24/7 named · 15-min" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "addons-1",
+      "type": "AddOns",
+      "data": {
+        "eyebrow": "Add-ons",
+        "headline": "## Optional, à la carte.",
+        "addons": [
+          {
+            "_id": "addon-1",
+            "title": "### Extra signals",
+            "body": "Beyond your plan's bundled signals. Useful for teams scaling production after a successful pilot.",
+            "priceLabel": "**£40** · per active signal · per month"
+          },
+          {
+            "_id": "addon-2",
+            "title": "### GPU compute",
+            "body": "For teams running deep-learning forecasts (transformers, large temporal models). Pinned to your residency region.",
+            "priceLabel": "**£2.40** · per GPU-hour · A10G class"
+          },
+          {
+            "_id": "addon-3",
+            "title": "### Premium support",
+            "body": "Named primary and secondary contact. 24/7 paging with a 15-minute response SLA. Quarterly architecture review.",
+            "priceLabel": "**£1,800** · per month · annual term"
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq-1",
+      "type": "FaqSection",
+      "data": {
+        "eyebrow": "Questions",
+        "headline": "## Things finance asks before signing.",
+        "intro": "Anything missing here? [Email procurement](#) — most answers come back the same day.",
+        "items": [
+          {
+            "_id": "faq-1",
+            "question": "What counts as a signal?",
+            "answer": "A signal is a single live metric, alert or forecast published into Pulse. A dashboard tile, a Slack alert rule, and a daily forecast each count as one signal. We err generous — a single multi-region rollout doesn't count as N signals just because it's filtered N ways."
+          },
+          {
+            "_id": "faq-2",
+            "question": "What if we exceed our signal cap?",
+            "answer": "Nothing breaks. Aura raises a soft cap alert on the workspace and your account manager reaches out to size up. No surprise overage line on the next invoice — pricing changes only after a written upgrade."
+          },
+          {
+            "_id": "faq-3",
+            "question": "Can we run Aura inside our own VPC?",
+            "answer": "Yes, on the Enterprise tier. Aura ships a single-tenant deployment to AWS, GCP, or Azure in your account, with our SRE team operating it under a shared-responsibility model. Median time from contract to first signal is six weeks."
+          },
+          {
+            "_id": "faq-4",
+            "question": "Where does our data sit?",
+            "answer": "Your data is pinned to the region named in your contract — London, Frankfurt, Virginia or Singapore. No cross-region replication unless you ask for it in writing. The control plane is region-local; only billing telemetry leaves the region."
+          },
+          {
+            "_id": "faq-5",
+            "question": "How are seats counted?",
+            "answer": "They aren't. Every plan is unlimited seats. Aura's pricing is sized to the data and signals running in production, not how many people in the operations team are watching them. Add finance, treasury, planning and ops without a billing conversation."
+          },
+          {
+            "_id": "faq-6",
+            "question": "Do you offer a non-profit or research discount?",
+            "answer": "Yes. Registered charities, public-sector teams and accredited academic groups receive a 40% discount on Studio and Scale. Email research@aura.co with your registration details."
+          },
+          {
+            "_id": "faq-7",
+            "question": "Can we cancel mid-term?",
+            "answer": "You can stop renewing at any time — the contract runs to its 12-month end. If a major outage or breach of SLA occurs, the standard MSA includes a termination-for-cause clause with a pro-rata refund. The legal team will not make you fight for it."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "CtaBanner",
+      "data": {
+        "eyebrow": "Early access",
+        "headline": "## Start a 30-day trial, or talk to procurement.",
+        "body": "Studio is self-serve. Scale and Enterprise begin with a working session — bring one ERP, one warehouse, and a planner who'll know whether the output is useful.",
+        "primaryCta": { "type": "external", "url": "#", "label": "Book a walkthrough" },
+        "secondaryCta": { "type": "external", "url": "#", "label": "Start a Studio trial" }
+      }
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "slug": "customers",
+  "seo": {
+    "title": "Customers — Aura Labs",
+    "description": "Aura is in production at 140-odd operations teams across finance, logistics and supply chain. The stories they let us tell, with figures their finance teams signed off on."
+  },
+  "sections": [
+    {
+      "id": "subhero-1",
+      "type": "SubHero",
+      "data": {
+        "eyebrow": "Customers · May 2026",
+        "headline": "# Numbers, not adjectives.",
+        "lead": "Aura is in production at 140-odd operations teams across finance, logistics and supply chain. Below are the stories they let us tell — with the figures their finance teams signed off on.",
+        "metaRows": [
+          { "_id": "meta-1", "label": "Customers", "value": "148" },
+          { "_id": "meta-2", "label": "Signals · live", "value": "11,420" },
+          { "_id": "meta-3", "label": "Rows / day", "value": "3.4B" },
+          { "_id": "meta-4", "label": "Retention · NDR", "value": "134%" }
+        ]
+      }
+    },
+    {
+      "id": "logos-1",
+      "type": "LogoStrip",
+      "data": {
+        "label": "In production at",
+        "meta": "A selection · not exhaustive",
+        "layout": "wall",
+        "logos": [
+          { "_id": "logo-1", "name": "Maersk", "style": "serif" },
+          { "_id": "logo-2", "name": "LLOYDS", "style": "sans" },
+          { "_id": "logo-3", "name": "DHL · GROUP", "style": "mono" },
+          { "_id": "logo-4", "name": "Ocado", "style": "serif" },
+          { "_id": "logo-5", "name": "ABN·AMRO", "style": "sans" },
+          { "_id": "logo-6", "name": "EUREX", "style": "mono" },
+          { "_id": "logo-7", "name": "Britvic", "style": "serif" },
+          { "_id": "logo-8", "name": "NATWEST", "style": "sans" },
+          { "_id": "logo-9", "name": "Hapag-Lloyd", "style": "serif" },
+          { "_id": "logo-10", "name": "ING · WHOLESALE", "style": "mono" },
+          { "_id": "logo-11", "name": "Picnic", "style": "serif" },
+          { "_id": "logo-12", "name": "RABOBANK", "style": "sans" }
+        ]
+      }
+    },
+    {
+      "id": "cases-1",
+      "type": "CaseStudyGrid",
+      "data": {
+        "eyebrow": "Case studies",
+        "headline": "## Six teams. Six quietly excellent quarters.",
+        "lead": "Filtered by year and verified against the customer's own systems before publishing. Click any card to read the long version.",
+        "cases": [
+          {
+            "_id": "case-maersk",
+            "industry": "Logistics · Maersk Northern Europe",
+            "title": "### Forty-one ports, one operating picture. Stockout incidents cut by sixty-four percent.",
+            "body": "Maersk's EMEA planning team had been hand-rolling overnight extracts from twenty-three SAP instances for nearly a decade. The reports landed at 06:00. The market moved at 02:00. They asked Aura to close that gap.",
+            "featured": true,
+            "stats": [
+              { "_id": "st-1", "value": "64% ▼", "label": "Stockout incidents · year-on-year" },
+              { "_id": "st-2", "value": "11→3", "label": "Days to close inventory report" },
+              { "_id": "st-3", "value": "£8.2M", "label": "Working capital released" },
+              { "_id": "st-4", "value": "41", "label": "Ports streamed into Pulse" }
+            ],
+            "link": { "type": "external", "url": "#", "label": "Read the full case study" }
+          },
+          {
+            "_id": "case-britvic",
+            "industry": "Retail finance · Britvic",
+            "title": "### The treasury team closed the books before lunch.",
+            "body": "Britvic Group rebuilt their daily cash forecast on top of Aura's Connect module. Bank feeds, AP, AR and FX in one signal — refreshed every fifteen minutes.",
+            "featured": false,
+            "stats": [
+              { "_id": "st-1", "value": "14h→40m", "label": "Time to a verified cash position" },
+              { "_id": "st-2", "value": "6", "label": "Spreadsheet jobs retired" }
+            ],
+            "link": { "type": "external", "url": "#", "label": "Read more" }
+          },
+          {
+            "_id": "case-eurex",
+            "industry": "Investment bank · Eurex",
+            "title": "### A clearing desk that watches itself.",
+            "body": "Eurex's settlement operations replaced a brittle Tableau-on-overnight-batch with Pulse on top of their FIX feed. Anomalies surface in seconds, not the next morning's incident review.",
+            "featured": false,
+            "stats": [
+              { "_id": "st-1", "value": "220ms", "label": "Median anomaly latency" },
+              { "_id": "st-2", "value": "0", "label": "Breaks missed in Q1 2026" }
+            ],
+            "link": { "type": "external", "url": "#", "label": "Read more" }
+          },
+          {
+            "_id": "case-ocado",
+            "industry": "Grocery · Ocado Technology",
+            "title": "### Demand forecasting the planners would actually use.",
+            "body": "A single Aura model replaced four legacy demand engines across the UK CFCs. The planning team built it themselves over a fortnight; the data-science team reviewed and shipped.",
+            "featured": false,
+            "stats": [
+              { "_id": "st-1", "value": "3.1%", "label": "MAPE on 7-day SKU forecast" },
+              { "_id": "st-2", "value": "£12M", "label": "Annual waste avoided" }
+            ],
+            "link": { "type": "external", "url": "#", "label": "Read more" }
+          },
+          {
+            "_id": "case-lloyds",
+            "industry": "Retail bank · Lloyds",
+            "title": "### One signal across forty-two payment rails.",
+            "body": "Lloyds' payments operations team unified Faster Payments, BACS, CHAPS and SEPA Instant under a single Pulse view — with a forecast model attached for liquidity planning.",
+            "featured": false,
+            "stats": [
+              { "_id": "st-1", "value": "42", "label": "Rails on one dashboard" },
+              { "_id": "st-2", "value": "99.991%", "label": "Signal uptime, year-to-date" }
+            ],
+            "link": { "type": "external", "url": "#", "label": "Read more" }
+          }
+        ]
+      }
+    },
+    {
+      "id": "press-1",
+      "type": "PressQuotes",
+      "data": {
+        "eyebrow": "In the press",
+        "quotes": [
+          {
+            "_id": "q-1",
+            "quote": "Aura is doing for back-office data what Bloomberg did for front-office prices: making the boring numbers fast, legible, and shared.",
+            "byline": "— Financial Times · April 2026"
+          },
+          {
+            "_id": "q-2",
+            "quote": "The most opinionated piece of enterprise software to come out of London this decade. Quietly excellent.",
+            "byline": "— Sifted · February 2026"
+          },
+          {
+            "_id": "q-3",
+            "quote": "A no-code model builder that actual planners use without resentment. That is a rare thing.",
+            "byline": "— The Information · January 2026"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "CtaBanner",
+      "data": {
+        "eyebrow": "Early access",
+        "headline": "## See what your team could publish next quarter.",
+        "body": "A 45-minute working session on your own data. No slides. No sales engineer reading off a deck. Three live signals at the end, or your time back.",
+        "primaryCta": { "type": "external", "url": "#", "label": "Book a walkthrough" },
+        "secondaryCta": { "type": "internal", "slug": "pricing", "label": "See pricing" }
+      }
+    }
+  ]
+}

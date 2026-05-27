@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "agntcms",
+  "version": "0.1.0",
+  "description": "agntcms channel: pushes UI-initiated tasks from the Next.js dev server into the Claude Code session.",
+  "mcpServers": {
+    "agntcms": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/channel/server.mjs"]
+    }
+  },
+  "channels": [
+    {
+      "server": "agntcms"
+    }
+  ]
+}

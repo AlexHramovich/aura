@@ -1,0 +1,60 @@
+{
+  "name": "site-header",
+  "type": "SiteHeader",
+  "data": {
+    "brandPrimary": "Aura",
+    "brandSecondary": "Labs",
+    "navItems": [
+      {
+        "_id": "nav-1",
+        "link": {
+          "type": "internal",
+          "slug": "product",
+          "label": "Product"
+        }
+      },
+      {
+        "_id": "nav-2",
+        "link": {
+          "type": "internal",
+          "slug": "customers",
+          "label": "Customers"
+        }
+      },
+      {
+        "_id": "nav-3",
+        "link": {
+          "type": "internal",
+          "slug": "pricing",
+          "label": "Pricing"
+        }
+      },
+      {
+        "_id": "nav-4",
+        "link": {
+          "type": "external",
+          "url": "#",
+          "label": "Changelog"
+        }
+      },
+      {
+        "_id": "nav-5",
+        "link": {
+          "type": "external",
+          "url": "#",
+          "label": "Docs"
+        }
+      }
+    ],
+    "signInCta": {
+      "type": "external",
+      "url": "#",
+      "label": "Sign in"
+    },
+    "primaryCta": {
+      "type": "external",
+      "url": "#",
+      "label": "Book a walkthrough"
+    }
+  }
+}
